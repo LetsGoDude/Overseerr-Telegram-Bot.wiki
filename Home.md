@@ -463,6 +463,9 @@ The bot operates in one of three modes, each defining how users authenticate and
 - In **API Mode**, users must select an Overseerr user before using `/check` or managing notifications.
 - In **Shared Mode**, regular users rely on the admin’s shared account and cannot access `/settings`. The admin must log in first to enable functionality. Group Mode, if enabled, restricts all interactions to the primary chat or thread.
 
+![3 Settings - Change Mode](https://github.com/user-attachments/assets/940a1f09-05df-43de-9d8c-973fca9e08b4)
+
+
 ---
 
 ### 7.3 Admin Commands
