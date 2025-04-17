@@ -15,6 +15,7 @@ This comprehensive documentation covers everything you need to set up, configure
 5. [Installation with Docker](#5-installation-with-docker)
    - [5.1 Using Docker Compose](#51-using-docker-compose)
    - [5.2 Without Docker Compose](#52-without-docker-compose)
+   - [5.3 NAS QNAP](#53-nas-qnap)
 6. [Bot Configuration](#6-bot-configuration)
    - [6.1 Operation Modes](#61-operation-modes)
    - [6.2 Password Protection](#62-password-protection)
@@ -319,6 +320,18 @@ You can deploy the bot using Docker, either with Docker Compose for easier confi
      ```bash
      docker logs overseerr-bot
      ```
+
+### 5.3 NAS QNAP
+
+![1](https://github.com/user-attachments/assets/2fa3d40f-5be4-45b7-b61c-b3b8645340a4)
+![2](https://github.com/user-attachments/assets/79601018-ed27-41b9-87e1-69a5b9cd0f1b)
+![3](https://github.com/user-attachments/assets/9528cec9-a2e8-4e44-a710-39e002fa084b)
+![4](https://github.com/user-attachments/assets/88979017-e7a0-4877-b288-6044e52e2352)
+![5](https://github.com/user-attachments/assets/612827f4-50c1-4ac8-8819-a083906eaa82)
+![6](https://github.com/user-attachments/assets/35330e3d-a9a6-484a-9fda-3edb36aa59d9)
+![7](https://github.com/user-attachments/assets/a35b5b52-b1ef-48dd-973d-3292c348a0ca)
+![8](https://github.com/user-attachments/assets/b9d5a621-28f4-43d5-b78c-73178fe883fe)
+![9](https://github.com/user-attachments/assets/dd2c98bc-7028-49b5-aa19-33e0d8c13939)
 
 ---
 
