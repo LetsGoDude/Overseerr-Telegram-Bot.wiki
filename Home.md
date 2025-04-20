@@ -48,7 +48,7 @@ This wiki provides detailed instructions on:
 This section covers installing the Overseerr Telegram Bot using Docker (with or without Compose), source installation on Ubuntu (or similar Linux systems), or on a NAS system.
 Also check out [Configuration](#configuration) for additional information.
 
-### Docker Installation (Without Compose) 🐳
+### Docker Installation (Without Compose)
 
 1. **Pull the Docker Image**:
 
@@ -88,7 +88,7 @@ Also check out [Configuration](#configuration) for additional information.
 > [!NOTE]
 > Ensure your Overseerr instance is accessible from the Docker container (e.g., use the correct IP or domain in `OVERSEERR_API_URL`).
 
-### Docker Installation (With Compose) 🐳
+### Docker Installation (With Compose)
 
 1. **Create a** `docker-compose.yml` **File**:
 
@@ -269,7 +269,7 @@ This section provides instructions for setting up the Overseerr Telegram Bot on 
 
 ---
 
-## Configuration ⚙️
+## Configuration
 
 The bot requires configuration via `config.py` (source installation) or environment variables (Docker), and it uses a `bot_config.json` file for runtime settings.
 
@@ -335,7 +335,7 @@ The bot creates a `bot_config.json` file in the `data/` directory to store runti
 
 ---
 
-## Usage 🚀
+## Usage
 
 This section explains how to use the bot’s commands and features in detail, including Group Mode and user management.
 
