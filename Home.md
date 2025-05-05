@@ -142,7 +142,7 @@ Also check out [Configuration](#configuration) for additional information.
    cd OverseerrRequestViaTelegramBot
    ```
 
-2. **Install Python** (3.8+ required):
+2. **Install Python** (3.10+ recommended, 3.9 should work):
 
    ```bash
    sudo apt update
