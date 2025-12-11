@@ -390,7 +390,13 @@ Group Mode restricts bot interactions to a designated Telegram group or thread, 
 
 1. **Ensure the Bot is in the Group**:
    - Add the bot to your Telegram group as a member (e.g., via the group’s “Add Member” option).
-   - The bot must have permission to read and send messages in the group.
+   - The bot must have permission to read, delete and send messages in the group. (Make the bot an admin in the group; that's the easiest way)
+   - **Turn off 'Group Privacy' in Bot Settings if the bot is password protected. ([Here's why](https://github.com/LetsGoDude/OverseerrRequestViaTelegramBot/issues/32))**
+      - Open a chat with @Botfather.
+      - Send /mybots and select your bot.
+      - Go to Bot Settings -> Group Privacy.
+      - Select Turn off.
+
 
 2. **Activate Group Mode**:
    - An admin runs `/settings` and selects “Toggle Group Mode” to enable it.
